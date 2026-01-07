@@ -17,6 +17,8 @@ namespace Irimia_Madalina_Lab2_bun_.Data
         public DbSet<Irimia_Madalina_Lab2_bun_.Models.Book> Book { get; set; } = default!;
         public DbSet <Irimia_Madalina_Lab2_bun_.Models.Customer> Customer { get; set; } = default!;
         public DbSet<Irimia_Madalina_Lab2_bun_.Models.Genre> Genre { get; set; } = default!;
+        public DbSet<Irimia_Madalina_Lab2_bun_.Models.Author> Author { get; set; } = default!;
+        public DbSet<Irimia_Madalina_Lab2_bun_.Models.Order> Order { get; set; } = default!;
        
     }
 }
